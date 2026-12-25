@@ -1,0 +1,7 @@
+{
+  "versionCode": 15,
+  "versionName": "0.9.9-github-updater",
+  "apkUrl": "https://github.com/tuancnybc-ai/AQT-Player-Update/releases/download/v0.9.9/player-debug-b.n.phat.hanh.apk",
+  "sha256": "347d955368552602703602684249a5692c9cb7c39f16e97a97d7a6a2d7d49808",
+  "releaseNotes": "Tích hợp kiểm tra cập nhật qua GitHub; tải APK và kiểm tra SHA-256."
+}
