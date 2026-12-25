@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.9.11-github-updater",
-  "apkUrl": "https://github.com/tuancnybc-ai/AQT-Player-Update/releases/download/v0.9.11/AQT-Player-0.9.11.apk",
-  "sha256": "258ddc343fda92674e64b4bc845ab6004b2bbc9ced00fafb61d45692394972b7",
-  "releaseNotes": "AQT Player 0.9.11: sửa lỗi xác minh SHA-256 trong cập nhật OTA."
+  "versionCode": 18,
+  "versionName": "0.9.12-github-updater",
+  "apkUrl": "https://github.com/tuancnybc-ai/AQT-Player-Update/releases/download/v0.9.12/AQT-Player-0.9.12.apk",
+  "sha256": "9a6000495a37ac6fe91a6607fe56ea747682271a3dd51bdf095ff2723848b375",
+  "releaseNotes": "AQT Player 0.9.12: thử nghiệm cập nhật OTA từ 0.9.11."
 }
